@@ -1,0 +1,14 @@
+# Module 2: The Digital Twin (Gazebo & Unity)
+
+## Focus
+Physics simulation and environment building.
+
+## Topics
+- Simulating physics, gravity, and collisions in Gazebo
+- High-fidelity rendering and human-robot interaction in Unity
+- Simulating sensors: LiDAR, Depth Cameras, and IMUs
+
+## Outcomes
+- Create virtual environments for robots
+- Simulate sensors and robotic movements
+- Understand digital twins for humanoid robots
